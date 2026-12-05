@@ -1,0 +1,1269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Food Gallery</title>
+
+
+    <!-- Tailwind -->
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+    <!-- Bootstrap Icons -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+
+    <!-- Google Fonts -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+
+        /* =====================================================
+           BODY
+        ===================================================== */
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+        }
+
+
+        /* =====================================================
+           CARD
+        ===================================================== */
+
+        .card {
+
+            position: absolute;
+
+            width: 250px;
+            height: 350px;
+
+            overflow: hidden;
+
+            border-radius: 26px;
+
+            transition:
+                left 0.85s cubic-bezier(.22,.61,.36,1),
+                transform 0.85s cubic-bezier(.22,.61,.36,1),
+                opacity 0.85s ease,
+                filter 0.85s ease,
+                box-shadow 0.85s ease;
+
+            will-change:
+                left,
+                transform;
+
+        }
+
+
+        /* =====================================================
+           IMAGE
+        ===================================================== */
+
+        .card img {
+
+            width: 100%;
+            height: 100%;
+
+            object-fit: cover;
+
+            transition:
+                transform 0.8s ease;
+
+        }
+
+
+        /* =====================================================
+           IMAGE HOVER
+        ===================================================== */
+
+        .card:hover img {
+
+            transform: scale(1.045);
+
+        }
+
+
+        /* =====================================================
+           CARD CONTENT
+        ===================================================== */
+
+        .card-content {
+
+            position: absolute;
+
+            left: 0;
+            right: 0;
+            bottom: 0;
+
+            padding:
+                70px 22px 22px;
+
+            background:
+                linear-gradient(
+                    to top,
+                    rgba(0,0,0,0.86),
+                    rgba(0,0,0,0.40),
+                    transparent
+                );
+
+        }
+
+
+        /* =====================================================
+           TITLE LINE
+        ===================================================== */
+
+        .title-line {
+
+            width: 24px;
+            height: 1px;
+
+            margin:
+                11px auto 0;
+
+            background:
+                rgba(120,113,108,0.32);
+
+        }
+
+
+        /* =====================================================
+           MOBILE
+        ===================================================== */
+
+        @media (max-width: 768px) {
+
+            .card {
+
+                width: 190px;
+                height: 270px;
+
+                border-radius: 21px;
+
+            }
+
+        }
+
+
+        /* =====================================================
+           SMALL MOBILE
+        ===================================================== */
+
+        @media (max-width: 480px) {
+
+            .card {
+
+                width: 165px;
+                height: 235px;
+
+                border-radius: 18px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body
+    class="min-h-screen
+           overflow-hidden
+           bg-[#f5f3ef]">
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+
+    <main
+        id="main"
+
+        class="relative
+               mx-auto
+               mt-48
+               h-[430px]
+               w-full
+               max-w-[1250px]">
+
+
+        <!-- =====================================================
+             TITLE
+        ====================================================== -->
+
+        <div
+            class="absolute
+                   -top-32
+                   left-1/2
+                   z-30
+                   -translate-x-1/2
+                   text-center
+                   whitespace-nowrap">
+
+
+            <!-- Small title -->
+
+            <p
+                class="mb-3
+                       text-[10px]
+                       font-semibold
+                       uppercase
+                       tracking-[7px]
+                       text-stone-400
+                       sm:text-xs
+                       sm:tracking-[9px]">
+
+                FOOD COLLECTION
+
+            </p>
+
+
+            <!-- Main title -->
+
+            <h1
+                class="font-['Playfair_Display']
+                       text-4xl
+                       font-semibold
+                       tracking-[3px]
+                       text-stone-900
+                       sm:text-5xl
+                       md:text-6xl">
+
+                Taste & Style
+
+            </h1>
+
+
+            <!-- Very subtle line -->
+
+            <div class="title-line"></div>
+
+
+        </div>
+
+
+
+        <!-- =====================================================
+             CARD 0
+        ====================================================== -->
+
+        <article
+            data-index="0"
+
+            class="card
+                   bg-white
+                   shadow-[0_12px_35px_rgba(0,0,0,0.10)]">
+
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQ3LDMLfC__Ui9jjhinnfKFUuHJYBby7pasFNKjedeew&s=10"
+                alt="Healthy Bowl">
+
+
+            <div class="card-content text-white">
+
+
+                <p
+                    class="mb-1
+                           text-[8px]
+                           font-medium
+                           uppercase
+                           tracking-[3px]
+                           text-white/60">
+
+                    Fresh
+
+                </p>
+
+
+                <h2
+                    class="text-lg
+                           font-semibold
+                           tracking-wide">
+
+                    Healthy Bowl
+
+                </h2>
+
+
+                <p
+                    class="mt-1
+                           text-[9px]
+                           font-light
+                           leading-4
+                           text-white/65">
+
+                    Fresh vegetables and natural ingredients.
+
+                </p>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =====================================================
+             CARD 1
+        ====================================================== -->
+
+        <article
+            data-index="1"
+
+            class="card
+                   bg-white
+                   shadow-[0_12px_35px_rgba(0,0,0,0.10)]">
+
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJ2JblKYzeuFv3D1nOfNgsr47Su5qTmAXJHiGZHj2zhA&s=10"
+                alt="Fresh Salad">
+
+
+            <div class="card-content text-white">
+
+
+                <p
+                    class="mb-1
+                           text-[8px]
+                           font-medium
+                           uppercase
+                           tracking-[3px]
+                           text-white/60">
+
+                    Natural
+
+                </p>
+
+
+                <h2
+                    class="text-lg
+                           font-semibold
+                           tracking-wide">
+
+                    Fresh Salad
+
+                </h2>
+
+
+                <p
+                    class="mt-1
+                           text-[9px]
+                           font-light
+                           leading-4
+                           text-white/65">
+
+                    A simple combination of fresh ingredients.
+
+                </p>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =====================================================
+             CARD 2 CENTER
+        ====================================================== -->
+
+        <article
+            data-index="2"
+
+            class="card
+                   bg-white
+                   shadow-[0_18px_45px_rgba(0,0,0,0.16)]">
+
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvMoJV51PQHMUOjRHxenySOLaXuSX_Abh6ZloFxJQwQw&s=10"
+                alt="Italian Pizza">
+
+
+            <!-- CENTER CARD CONTENT -->
+
+            <div class="card-content text-white">
+
+
+                <p
+                    class="mb-1
+                           text-[8px]
+                           font-medium
+                           uppercase
+                           tracking-[3px]
+                           text-white/65">
+
+                    Signature
+
+                </p>
+
+
+                <h2
+                    class="text-xl
+                           font-semibold
+                           tracking-wide">
+
+                    Italian Pizza
+
+                </h2>
+
+
+                <!-- FIXED DESCRIPTION -->
+
+                <p
+                    class="mt-1
+                           text-[9px]
+                           font-light
+                           leading-4
+                           text-white/70">
+
+                    Crispy crust, fresh cheese and rich flavor.
+
+                </p>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =====================================================
+             CARD 3
+        ====================================================== -->
+
+        <article
+            data-index="3"
+
+            class="card
+                   bg-white
+                   shadow-[0_12px_35px_rgba(0,0,0,0.10)]">
+
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRvR-Tg_TjhbnTaSTM560xLJvhDppd0rzZqfkwxHrdLw&s=10"
+                alt="Green Plate">
+
+
+            <div class="card-content text-white">
+
+
+                <p
+                    class="mb-1
+                           text-[8px]
+                           font-medium
+                           uppercase
+                           tracking-[3px]
+                           text-white/60">
+
+                    Organic
+
+                </p>
+
+
+                <h2
+                    class="text-lg
+                           font-semibold
+                           tracking-wide">
+
+                    Green Plate
+
+                </h2>
+
+
+                <p
+                    class="mt-1
+                           text-[9px]
+                           font-light
+                           leading-4
+                           text-white/65">
+
+                    Colorful vegetables with a modern touch.
+
+                </p>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =====================================================
+             CARD 4
+        ====================================================== -->
+
+        <article
+            data-index="4"
+
+            class="card
+                   bg-white
+                   shadow-[0_12px_35px_rgba(0,0,0,0.10)]">
+
+
+            <img
+                src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSz0ZtAg2mlhuByT8Ap-3yjKeFX6NnGvn12T2RjwKib0Q&s=10"
+                alt="Sweet Dessert">
+
+
+            <div class="card-content text-white">
+
+
+                <p
+                    class="mb-1
+                           text-[8px]
+                           font-medium
+                           uppercase
+                           tracking-[3px]
+                           text-white/60">
+
+                    Dessert
+
+                </p>
+
+
+                <h2
+                    class="text-lg
+                           font-semibold
+                           tracking-wide">
+
+                    Sweet Moment
+
+                </h2>
+
+
+                <p
+                    class="mt-1
+                           text-[9px]
+                           font-light
+                           leading-4
+                           text-white/65">
+
+                    A delicate dessert for the perfect ending.
+
+                </p>
+
+
+            </div>
+
+        </article>
+
+
+
+        <!-- =====================================================
+             LEFT ARROW
+        ====================================================== -->
+
+        <button
+            id="clickL"
+
+            aria-label="Previous slide"
+
+            class="absolute
+                   left-[3%]
+                   top-1/2
+                   z-40
+                   flex
+                   h-11
+                   w-11
+                   -translate-y-1/2
+                   items-center
+                   justify-center
+                   rounded-full
+                   border
+                   border-stone-200/80
+                   bg-white/90
+                   text-stone-700
+                   shadow-[0_8px_25px_rgba(0,0,0,0.08)]
+                   backdrop-blur-sm
+                   transition-all
+                   duration-300
+                   hover:scale-110
+                   hover:bg-stone-900
+                   hover:text-white
+                   sm:left-[5%]">
+
+
+            <i class="bi bi-chevron-left text-sm"></i>
+
+
+        </button>
+
+
+
+        <!-- =====================================================
+             RIGHT ARROW
+        ====================================================== -->
+
+        <button
+            id="clickR"
+
+            aria-label="Next slide"
+
+            class="absolute
+                   right-[3%]
+                   top-1/2
+                   z-40
+                   flex
+                   h-11
+                   w-11
+                   -translate-y-1/2
+                   items-center
+                   justify-center
+                   rounded-full
+                   border
+                   border-stone-200/80
+                   bg-white/90
+                   text-stone-700
+                   shadow-[0_8px_25px_rgba(0,0,0,0.08)]
+                   backdrop-blur-sm
+                   transition-all
+                   duration-300
+                   hover:scale-110
+                   hover:bg-stone-900
+                   hover:text-white
+                   sm:right-[5%]">
+
+
+            <i class="bi bi-chevron-right text-sm"></i>
+
+
+        </button>
+
+
+
+        <!-- =====================================================
+             DOTS
+        ====================================================== -->
+
+        <ul
+            id="list"
+
+            class="absolute
+                   -bottom-10
+                   left-1/2
+                   z-40
+                   flex
+                   -translate-x-1/2
+                   items-center
+                   gap-3">
+
+
+            <li
+                class="h-1.5
+                       w-1.5
+                       cursor-pointer
+                       rounded-full
+                       bg-stone-900
+                       transition-all
+                       duration-500">
+            </li>
+
+
+            <li
+                class="h-1.5
+                       w-1.5
+                       cursor-pointer
+                       rounded-full
+                       bg-stone-300
+                       transition-all
+                       duration-500">
+            </li>
+
+
+            <li
+                class="h-1.5
+                       w-1.5
+                       cursor-pointer
+                       rounded-full
+                       bg-stone-300
+                       transition-all
+                       duration-500">
+            </li>
+
+
+            <li
+                class="h-1.5
+                       w-1.5
+                       cursor-pointer
+                       rounded-full
+                       bg-stone-300
+                       transition-all
+                       duration-500">
+            </li>
+
+
+            <li
+                class="h-1.5
+                       w-1.5
+                       cursor-pointer
+                       rounded-full
+                       bg-stone-300
+                       transition-all
+                       duration-500">
+            </li>
+
+
+        </ul>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+    ====================================================== -->
+
+    <script>
+
+
+        const _main =
+            document.querySelector('#main')
+
+
+        const img =
+            document.querySelectorAll('.card')
+
+
+        const clickR =
+            document.querySelector('#clickR')
+
+
+        const clickL =
+            document.querySelector('#clickL')
+
+
+        const li =
+            document.querySelectorAll('#list li')
+
+
+        let x
+
+
+
+        /* =====================================================
+           START
+        ===================================================== */
+
+        detectCenter()
+
+        ato()
+
+
+
+        /* =====================================================
+           RIGHT
+        ===================================================== */
+
+        clickR.addEventListener(
+            'click',
+            () => {
+
+
+                img.forEach((val) => {
+
+                    let temp =
+                        Number(
+                            val.getAttribute(
+                                'data-index'
+                            )
+                        )
+
+
+                    if (temp < 4) {
+
+                        temp++
+
+                    }
+
+                    else {
+
+                        temp = 0
+
+                    }
+
+
+                    val.setAttribute(
+                        'data-index',
+                        temp
+                    )
+
+                })
+
+
+                detectCenter()
+
+                ato()
+
+            }
+        )
+
+
+
+        /* =====================================================
+           LEFT
+        ===================================================== */
+
+        clickL.addEventListener(
+            'click',
+            () => {
+
+
+                img.forEach((val) => {
+
+                    let temp =
+                        Number(
+                            val.getAttribute(
+                                'data-index'
+                            )
+                        )
+
+
+                    if (temp > 0) {
+
+                        temp--
+
+                    }
+
+                    else {
+
+                        temp = 4
+
+                    }
+
+
+                    val.setAttribute(
+                        'data-index',
+                        temp
+                    )
+
+                })
+
+
+                detectCenter()
+
+                ato()
+
+            }
+        )
+
+
+
+        /* =====================================================
+           DETECT CENTER
+        ===================================================== */
+
+        function detectCenter() {
+
+
+            img.forEach((val) => {
+
+
+                const index =
+                    Number(
+                        val.getAttribute(
+                            'data-index'
+                        )
+                    )
+
+
+
+                /* ================= CENTER ================= */
+
+                if (index === 2) {
+
+
+                    val.style.left =
+                        '50%'
+
+
+                    val.style.transform =
+                        'translateX(-50%) scale(1.12)'
+
+
+                    val.style.opacity =
+                        '1'
+
+
+                    val.style.filter =
+                        'blur(0px)'
+
+
+                    val.style.zIndex =
+                        '20'
+
+
+                    val.style.boxShadow =
+                        '0 22px 55px rgba(0,0,0,0.18)'
+
+
+                }
+
+
+
+                /* ================= LEFT ================= */
+
+                else if (index === 1) {
+
+
+                    val.style.left =
+                        'calc(50% - 285px)'
+
+
+                    val.style.transform =
+                        'translateX(-50%) scale(0.9)'
+
+
+                    val.style.opacity =
+                        '0.95'
+
+
+                    val.style.filter =
+                        'blur(0px)'
+
+
+                    val.style.zIndex =
+                        '10'
+
+
+                    val.style.boxShadow =
+                        '0 10px 30px rgba(0,0,0,0.08)'
+
+
+                }
+
+
+
+                /* ================= RIGHT ================= */
+
+                else if (index === 3) {
+
+
+                    val.style.left =
+                        'calc(50% + 285px)'
+
+
+                    val.style.transform =
+                        'translateX(-50%) scale(0.9)'
+
+
+                    val.style.opacity =
+                        '0.95'
+
+
+                    val.style.filter =
+                        'blur(0px)'
+
+
+                    val.style.zIndex =
+                        '10'
+
+
+                    val.style.boxShadow =
+                        '0 10px 30px rgba(0,0,0,0.08)'
+
+
+                }
+
+
+
+                /* ================= FAR LEFT ================= */
+
+                else if (index === 0) {
+
+
+                    val.style.left =
+                        'calc(50% - 510px)'
+
+
+                    val.style.transform =
+                        'translateX(-50%) scale(0.78)'
+
+
+                    val.style.opacity =
+                        '0.42'
+
+
+                    val.style.filter =
+                        'blur(2px)'
+
+
+                    val.style.zIndex =
+                        '5'
+
+
+                    val.style.boxShadow =
+                        '0 8px 25px rgba(0,0,0,0.05)'
+
+
+                }
+
+
+
+                /* ================= FAR RIGHT ================= */
+
+                else if (index === 4) {
+
+
+                    val.style.left =
+                        'calc(50% + 510px)'
+
+
+                    val.style.transform =
+                        'translateX(-50%) scale(0.78)'
+
+
+                    val.style.opacity =
+                        '0.42'
+
+
+                    val.style.filter =
+                        'blur(2px)'
+
+
+                    val.style.zIndex =
+                        '5'
+
+
+                    val.style.boxShadow =
+                        '0 8px 25px rgba(0,0,0,0.05)'
+
+
+                }
+
+            })
+
+
+
+            /* =================================================
+               DOTS
+            ================================================= */
+
+            img.forEach((val) => {
+
+
+                const index =
+                    Number(
+                        val.getAttribute(
+                            'data-index'
+                        )
+                    )
+
+
+                if (index === 2) {
+
+
+                    const cardNumber =
+                        Array.from(img)
+                            .indexOf(val)
+
+
+                    li.forEach((item) => {
+
+                        item.classList.remove(
+                            'bg-stone-900',
+                            'scale-[1.8]'
+                        )
+
+                        item.classList.add(
+                            'bg-stone-300'
+                        )
+
+                    })
+
+
+                    li[cardNumber].classList.remove(
+                        'bg-stone-300'
+                    )
+
+
+                    li[cardNumber].classList.add(
+                        'bg-stone-900',
+                        'scale-[1.8]'
+                    )
+
+                }
+
+            })
+
+        }
+
+
+
+        /* =====================================================
+           AUTO SLIDER
+        ===================================================== */
+
+        function ato() {
+
+
+            clearInterval(x)
+
+
+            x = setInterval(() => {
+
+                clickR.click()
+
+            }, 3500)
+
+        }
+
+
+
+        /* =====================================================
+           PAUSE ON MOUSE
+        ===================================================== */
+
+        _main.addEventListener(
+            'mouseenter',
+            () => {
+
+                clearInterval(x)
+
+            }
+        )
+
+
+
+        /* =====================================================
+           RESUME
+        ===================================================== */
+
+        _main.addEventListener(
+            'mouseleave',
+            () => {
+
+                ato()
+
+            }
+        )
+
+
+
+        /* =====================================================
+           DOT CLICK
+        ===================================================== */
+
+        li.forEach((item, i) => {
+
+
+            item.addEventListener(
+                'click',
+                () => {
+
+
+                    const currentCard =
+                        Array.from(img)
+                            .find((card) => {
+
+                                return Number(
+                                    card.getAttribute(
+                                        'data-index'
+                                    )
+                                ) === 2
+
+                            })
+
+
+                    const currentIndex =
+                        Array.from(img)
+                            .indexOf(currentCard)
+
+
+                    let difference =
+                        i - currentIndex
+
+
+                    if (difference > 2) {
+
+                        difference -= 5
+
+                    }
+
+
+                    if (difference < -2) {
+
+                        difference += 5
+
+                    }
+
+
+                    img.forEach((val) => {
+
+
+                        let current =
+                            Number(
+                                val.getAttribute(
+                                    'data-index'
+                                )
+                            )
+
+
+                        let newIndex =
+                            current + difference
+
+
+                        if (newIndex < 0) {
+
+                            newIndex += 5
+
+                        }
+
+
+                        if (newIndex > 4) {
+
+                            newIndex -= 5
+
+                        }
+
+
+                        val.setAttribute(
+                            'data-index',
+                            newIndex
+                        )
+
+                    })
+
+
+                    detectCenter()
+
+                    ato()
+
+                }
+            )
+
+        })
+
+    </script>
+
+
+</body>
+
+</html>
